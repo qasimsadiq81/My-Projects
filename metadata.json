@@ -1,0 +1,5 @@
+{
+  "name": "North Fiber Cuts Dashboard",
+  "description": "A sophisticated analytics dashboard for monitoring fiber outages, MTTR metrics, and SLA compliance for North region fiber networks.",
+  "requestFramePermissions": []
+}
